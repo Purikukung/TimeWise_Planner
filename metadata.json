@@ -1,0 +1,5 @@
+{
+  "name": "TimeWise Planner (Thai)",
+  "description": "A focused To-Do list application with Daily/Weekly/Monthly views, 24-hour deadline alerts, and persistent local storage.",
+  "requestFramePermissions": []
+}
